@@ -32,3 +32,6 @@ GitHub Actions builds the debug APK:
 - Uses the official hosted Space; it is not a private or guaranteed-free inference server.
 - Generated audio download behavior depends on the hosted interface and Android WebView support.
 - This starter does not yet provide a self-hosted inference server or an offline model.
+
+
+Build workflow: `.github/workflows/build-apk.yml` runs on pushes to `main` and can also be started manually from the Actions tab.
